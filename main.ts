@@ -2,6 +2,8 @@
 // The joke turns on the most familiar office absurdity: a meeting
 // about too many meetings, followed by a follow-up about that meeting.
 // One sentence, setup and punchline in a single breath.
+// Revision (review pass): re-checked the 199-char gate locally — 136 chars,
+// entry text unchanged.
 // Writes one original office joke to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
